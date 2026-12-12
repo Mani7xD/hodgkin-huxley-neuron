@@ -1,0 +1,223 @@
+{
+  "input": "step",
+  "amp": 10.0,
+  "dt": 0.01,
+  "t_end": 50.0,
+  "accuracy": {
+    "dt": 0.01,
+    "stable": true,
+    "n_spikes_euler": 1,
+    "n_spikes_ref": 1,
+    "spike_counts_match": true,
+    "spike_times_euler": [
+      6.9281055500797155
+    ],
+    "spike_times_ref": [
+      6.9014066617403955
+    ],
+    "spike_time_err_mean_ms": 0.026698888339319993,
+    "spike_time_err_max_ms": 0.026698888339319993,
+    "spikes_matched_pct": 100.0,
+    "tol_ms": 0.1,
+    "peak_V_euler": 40.54309034606242,
+    "peak_V_ref": 40.26701414387756,
+    "peak_err_mV": 0.2760762021848606,
+    "rms_err_mV": 0.5237710480753217,
+    "max_err_mV": 8.282627575455015,
+    "nrmse_pct": 0.4540883902280806,
+    "waveform_accuracy_pct": 99.54591160977192
+  },
+  "convergence_order": 0.9948394322463406,
+  "thresholds": {
+    "onset_uA_cm2": 6.26953125,
+    "block_uA_cm2": 62.87109375
+  },
+  "monte_carlo": {
+    "n": 200,
+    "rel_sd": 0.05,
+    "seed": 0,
+    "spike_count": {
+      "n": 200,
+      "mean": 1.0,
+      "sd": 0.0,
+      "ci_lo": 1.0,
+      "ci_hi": 1.0,
+      "p_lo": 1.0,
+      "p_hi": 1.0
+    },
+    "first_spike_latency_ms": {
+      "n": 200,
+      "mean": 6.906641619453882,
+      "sd": 0.07505736419667654,
+      "ci_lo": 6.896175741848142,
+      "ci_hi": 6.9171074970596225,
+      "p_lo": 6.7611638902148385,
+      "p_hi": 7.055193395013977
+    },
+    "peak_V_mV": {
+      "n": 200,
+      "mean": 40.178713535032564,
+      "sd": 0.701561207101138,
+      "ci_lo": 40.08088897371149,
+      "ci_hi": 40.27653809635364,
+      "p_lo": 38.647473950694604,
+      "p_hi": 41.37510508723977
+    },
+    "fraction_spiking": {
+      "k": 200,
+      "n": 200,
+      "p": 1.0,
+      "ci_lo": 0.9811546736227335,
+      "ci_hi": 1.0
+    }
+  },
+  "convergence": {
+    "order": 0.9948394322454255,
+    "rows": [
+      {
+        "dt": 0.04,
+        "stable": true,
+        "n_spikes_euler": 1,
+        "n_spikes_ref": 1,
+        "spike_counts_match": true,
+        "spike_times_euler": [
+          7.006266778072404
+        ],
+        "spike_times_ref": [
+          6.901406661740387
+        ],
+        "spike_time_err_mean_ms": 0.1048601163320173,
+        "spike_time_err_max_ms": 0.1048601163320173,
+        "spikes_matched_pct": 0.0,
+        "tol_ms": 0.1,
+        "peak_V_euler": 41.31403555837375,
+        "peak_V_ref": 40.17089903322371,
+        "peak_err_mV": 1.143136525150041,
+        "rms_err_mV": 2.021670067327477,
+        "max_err_mV": 30.100317942159275,
+        "nrmse_pct": 1.7541681852085595,
+        "waveform_accuracy_pct": 98.24583181479144
+      },
+      {
+        "dt": 0.02,
+        "stable": true,
+        "n_spikes_euler": 1,
+        "n_spikes_ref": 1,
+        "spike_counts_match": true,
+        "spike_times_euler": [
+          6.954418358061876
+        ],
+        "spike_times_ref": [
+          6.901406661740387
+        ],
+        "spike_time_err_mean_ms": 0.053011696321489055,
+        "spike_time_err_max_ms": 0.053011696321489055,
+        "spikes_matched_pct": 100.0,
+        "tol_ms": 0.1,
+        "peak_V_euler": 40.82392572646178,
+        "peak_V_ref": 40.26701414387757,
+        "peak_err_mV": 0.5569115825842132,
+        "rms_err_mV": 1.0377336687031624,
+        "max_err_mV": 16.205007726620146,
+        "nrmse_pct": 0.8996732691478095,
+        "waveform_accuracy_pct": 99.10032673085219
+      },
+      {
+        "dt": 0.01,
+        "stable": true,
+        "n_spikes_euler": 1,
+        "n_spikes_ref": 1,
+        "spike_counts_match": true,
+        "spike_times_euler": [
+          6.9281055500797155
+        ],
+        "spike_times_ref": [
+          6.901406661740387
+        ],
+        "spike_time_err_mean_ms": 0.026698888339328875,
+        "spike_time_err_max_ms": 0.026698888339328875,
+        "spikes_matched_pct": 100.0,
+        "tol_ms": 0.1,
+        "peak_V_euler": 40.54309034606242,
+        "peak_V_ref": 40.26701414387757,
+        "peak_err_mV": 0.2760762021848535,
+        "rms_err_mV": 0.5237710480755042,
+        "max_err_mV": 8.282627575457669,
+        "nrmse_pct": 0.45408839022823877,
+        "waveform_accuracy_pct": 99.54591160977176
+      },
+      {
+        "dt": 0.005,
+        "stable": true,
+        "n_spikes_euler": 1,
+        "n_spikes_ref": 1,
+        "spike_counts_match": true,
+        "spike_times_euler": [
+          6.914805286398492
+        ],
+        "spike_times_ref": [
+          6.901406661740387
+        ],
+        "spike_time_err_mean_ms": 0.013398624658105263,
+        "spike_time_err_max_ms": 0.013398624658105263,
+        "spikes_matched_pct": 100.0,
+        "tol_ms": 0.1,
+        "peak_V_euler": 40.404407875170556,
+        "peak_V_ref": 40.26701414387757,
+        "peak_err_mV": 0.13739373129298826,
+        "rms_err_mV": 0.2628401000593641,
+        "max_err_mV": 4.168870463656527,
+        "nrmse_pct": 0.22787177405456852,
+        "waveform_accuracy_pct": 99.77212822594544
+      },
+      {
+        "dt": 0.0025,
+        "stable": true,
+        "n_spikes_euler": 1,
+        "n_spikes_ref": 1,
+        "spike_counts_match": true,
+        "spike_times_euler": [
+          6.908114306929467
+        ],
+        "spike_times_ref": [
+          6.901406661740387
+        ],
+        "spike_time_err_mean_ms": 0.006707645189080402,
+        "spike_time_err_max_ms": 0.006707645189080402,
+        "spikes_matched_pct": 100.0,
+        "tol_ms": 0.1,
+        "peak_V_euler": 40.33594803700157,
+        "peak_V_ref": 40.26783101807943,
+        "peak_err_mV": 0.06811701892214472,
+        "rms_err_mV": 0.13162320057125645,
+        "max_err_mV": 2.090063017837803,
+        "nrmse_pct": 0.11411119258594843,
+        "waveform_accuracy_pct": 99.88588880741405
+      },
+      {
+        "dt": 0.00125,
+        "stable": true,
+        "n_spikes_euler": 1,
+        "n_spikes_ref": 1,
+        "spike_counts_match": true,
+        "spike_times_euler": [
+          6.904763405437593
+        ],
+        "spike_times_ref": [
+          6.901406661740387
+        ],
+        "spike_time_err_mean_ms": 0.003356743697206177,
+        "spike_time_err_max_ms": 0.003356743697206177,
+        "spikes_matched_pct": 100.0,
+        "tol_ms": 0.1,
+        "peak_V_euler": 40.30195385740332,
+        "peak_V_ref": 40.26783101807943,
+        "peak_err_mV": 0.03412283932389215,
+        "rms_err_mV": 0.06585790001423682,
+        "max_err_mV": 1.0460833452463785,
+        "nrmse_pct": 0.057095735302029604,
+        "waveform_accuracy_pct": 99.94290426469797
+      }
+    ]
+  }
+}

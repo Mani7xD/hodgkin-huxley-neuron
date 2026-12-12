@@ -1,0 +1,24 @@
+Forward Euler (dt = 0.01 ms) vs adaptive reference (rtol = 1e-10)
+  Numerically stable            : yes
+  Spikes (Euler / reference)    : 1 / 1
+  Spike-time error mean / max   : 0.0267 / 0.0267 ms
+  Spikes matched within 0.1 ms : 100.0%
+  Peak voltage error            : 0.276 mV (40.54 vs 40.27)
+  Waveform RMS error            : 0.524 mV (max 8.283 mV)
+  Waveform accuracy             : 99.55%   (= 100% - RMS error / voltage range)
+
+Monte Carlo: 200 runs, gNa/gK/gL each scattered by 5% (1 s.d.), seed 0
+  Runs that spiked          : 200/200 = 100.0%   (95% CI 98.1-100.0%, Wilson)
+  Quantity                       mean          95% CI of mean        95% of runs lie in
+  Spikes per run                1.000   [   1.000,    1.000]   [   1.000,    1.000]
+  First-spike latency ms        6.907   [   6.896,    6.917]   [   6.761,    7.055]
+  Peak voltage mV              40.179   [  40.081,   40.277]   [  38.647,   41.375]
+
+Convergence study (observed order 0.99; forward Euler should give ~1.0)
+    dt (ms)  RMS err (mV)  max spike err (ms)  waveform acc %
+       0.04        2.0217              0.1049           98.25
+       0.02        1.0377              0.0530           99.10
+       0.01        0.5238              0.0267           99.55
+      0.005        0.2628              0.0134           99.77
+     0.0025        0.1316              0.0067           99.89
+    0.00125        0.0659              0.0034           99.94
