@@ -91,6 +91,8 @@ pip install streamlit && streamlit run app/app.py
 
 Or open the Colab notebook and choose Runtime > Run all.
 
+https://colab.research.google.com/drive/1tmREZ-mZv6VhW6l6WeXk63zJ8JMh3jXt
+
 ## Limitations
 
 - Numerical accuracy is not biological accuracy: it shows the code solves the equations correctly, not that the equations match a given neuron.
