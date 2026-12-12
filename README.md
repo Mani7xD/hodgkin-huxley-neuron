@@ -93,6 +93,8 @@ Or open the Colab notebook and choose Runtime > Run all.
 
 https://colab.research.google.com/drive/1tmREZ-mZv6VhW6l6WeXk63zJ8JMh3jXt
 
+https://hodgkin-huxley-model.streamlit.app/
+
 ## Limitations
 
 - Numerical accuracy is not biological accuracy: it shows the code solves the equations correctly, not that the equations match a given neuron.
